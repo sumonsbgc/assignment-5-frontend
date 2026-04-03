@@ -1,0 +1,45 @@
+{
+	"name": "movie-portal-frontend",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "bun --bun next dev --turbopack",
+		"build": "bun --bun next build",
+		"start": "bun --bun next start",
+		"lint": "next lint",
+		"typecheck": "tsc --noEmit",
+		"build:icons": "node scripts/build-icons.mjs"
+	},
+	"dependencies": {
+		"@stripe/react-stripe-js": "^6.4.0",
+		"@stripe/stripe-js": "^9.6.0",
+		"@tailwindcss/postcss": "^4.2.2",
+		"@tanstack/react-form": "^1.14.0",
+		"@tanstack/react-query": "^5.75.5",
+		"@tanstack/react-query-devtools": "^5.75.5",
+		"@tanstack/react-table": "^8.21.3",
+		"axios": "^1.14.0",
+		"class-variance-authority": "^0.7.1",
+		"clsx": "^2.1.1",
+		"hls.js": "^1.6.5",
+		"jose": "^5.10.0",
+		"lucide-react": "^0.511.0",
+		"next": "16.2.2",
+		"react": "^19.0.0",
+		"react-dom": "^19.0.0",
+		"sonner": "^2.0.7",
+		"tailwind-merge": "^3.2.0",
+		"tailwindcss": "^4.2.2",
+		"zod": "^3.25.28",
+		"zustand": "^5.0.5"
+	},
+	"devDependencies": {
+		"@eslint/eslintrc": "^3",
+		"@types/node": "^22",
+		"@types/react": "^19",
+		"@types/react-dom": "^19",
+		"eslint": "^9",
+		"eslint-config-next": "16.2.2",
+		"typescript": "^5"
+	}
+}
