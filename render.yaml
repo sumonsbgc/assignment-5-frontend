@@ -1,0 +1,28 @@
+# Render Blueprint — assignment-5 frontend
+# Deploy via: Render Dashboard → New → Blueprint → connect this repo
+#
+# After first deploy, set every env var marked `sync: false` in
+# Render Dashboard → Environment.
+
+services:
+  - type: web
+    name: assignment-5-frontend
+    runtime: node
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: pnpm install --frozen-lockfile && npx next build
+    startCommand: npx next start -p $PORT
+    healthCheckPath: /
+    autoDeploy: false          # GitHub Actions handles deploys
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: BACKEND_URL
+        sync: false            # e.g. https://assignment-5-backend.onrender.com
+      - key: NEXT_PUBLIC_API_URL
+        sync: false            # e.g. https://assignment-5-backend.onrender.com/api/v1
+      - key: NEXT_PUBLIC_FRONTEND_URL
+        sync: false            # e.g. https://assignment-5-frontend.onrender.com
+      - key: NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY
+        sync: false
