@@ -16,24 +16,32 @@ const COOKIE_BASE = {
 type Role = "USER" | "MODERATOR" | "ADMIN";
 
 export async function loginAction(data: { email: string; password: string }) {
-  const res = await fetch(`${BACKEND}/api/v1/auth/login`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(data),
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${BACKEND}/api/v1/auth/login`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+  } catch {
+    return { error: "Cannot reach the server. Please try again later." };
+  }
 
   if (!res.ok) {
     const body = await res.json().catch(() => ({}));
     return { error: body?.error?.message ?? "Login failed" };
   }
 
-  const { accessToken, user } = await res.json();
+  const { accessToken, user } = await res.json().catch(() => ({})) as {
+    accessToken: string;
+    user: { id: number; name: string; email: string; role: Role };
+  };
+
+  if (!accessToken) return { error: "Unexpected response from server" };
 
   const cookieStore = await cookies();
   cookieStore.set("access_token", accessToken, COOKIE_BASE);
 
-  // accessToken is returned so the client-side store can attach it as a
-  // Bearer header on subsequent API calls (the cookie is httpOnly).
   return { success: true, user, accessToken };
 }
 
@@ -48,21 +56,30 @@ export async function staffLoginAction(data: {
   email: string;
   password: string;
 }) {
-  const res = await fetch(`${BACKEND}/api/v1/auth/login`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(data),
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${BACKEND}/api/v1/auth/login`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+  } catch {
+    return { error: "Cannot reach the server. Please try again later." };
+  }
 
   if (!res.ok) {
     const body = await res.json().catch(() => ({}));
     return { error: body?.error?.message ?? "Login failed" };
   }
 
-  const { accessToken, user } = await res.json() as {
+  const payload = await res.json().catch(() => null) as {
     accessToken: string;
     user: { id: number; name: string; email: string; role: Role };
-  };
+  } | null;
+
+  if (!payload?.accessToken) return { error: "Unexpected response from server" };
+
+  const { accessToken, user } = payload;
 
   if (user.role === "USER") {
     return {
@@ -82,11 +99,16 @@ export async function registerAction(data: {
   email: string;
   password: string;
 }) {
-  const res = await fetch(`${BACKEND}/api/v1/auth/register`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(data),
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${BACKEND}/api/v1/auth/register`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+  } catch {
+    return { error: "Cannot reach the server. Please try again later." };
+  }
 
   if (!res.ok) {
     const body = await res.json().catch(() => ({}));
