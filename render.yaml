@@ -19,10 +19,10 @@ services:
       - key: NODE_ENV
         value: production
       - key: BACKEND_URL
-        sync: false            # e.g. https://assignment-5-backend.onrender.com
+        value: https://assignment-5-backend-k3q8.onrender.com
       - key: NEXT_PUBLIC_API_URL
-        sync: false            # e.g. https://assignment-5-backend.onrender.com/api/v1
+        value: https://assignment-5-backend-k3q8.onrender.com/api/v1
       - key: NEXT_PUBLIC_FRONTEND_URL
-        sync: false            # e.g. https://assignment-5-frontend.onrender.com
+        value: https://assignment-5-frontend.onrender.com
       - key: NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY
         sync: false
