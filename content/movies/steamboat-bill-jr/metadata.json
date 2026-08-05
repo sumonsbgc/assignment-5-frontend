@@ -1,0 +1,19 @@
+{
+  "title": "Steamboat Bill, Jr.",
+  "slug": "steamboat-bill-jr",
+  "description": "The college-educated son of a gruff riverboat captain returns home and falls in love with the daughter of his father's rival. Features Keaton's most breathtaking stunt: the house facade collapsing around him.",
+  "year": 1928,
+  "director": "Charles Reisner",
+  "cast": ["Buster Keaton", "Ernest Torrence", "Marion Byron"],
+  "duration": 71,
+  "price": 0,
+  "isPremium": false,
+  "genres": ["comedy", "action"],
+  "status": "PUBLISHED",
+  "platforms": ["Web", "Mobile"],
+  "archiveId": "SteamboatBillJr",
+  "videoFile": "Steamboat_Bill.Jr_512kb.mp4",
+  "posterUrl": "https://archive.org/services/img/SteamboatBillJr",
+  "backdropUrl": "https://archive.org/services/img/SteamboatBillJr",
+  "videoUrl": "https://archive.org/download/SteamboatBillJr/Steamboat_Bill.Jr_512kb.mp4"
+}

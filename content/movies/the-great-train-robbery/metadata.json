@@ -1,0 +1,19 @@
+{
+  "title": "The Great Train Robbery",
+  "slug": "the-great-train-robbery",
+  "description": "A band of outlaws rob a mail train and make their escape into the mountains, only to be pursued by a sheriff's posse. Widely considered the first narrative film ever made.",
+  "year": 1903,
+  "director": "Edwin S. Porter",
+  "cast": ["Broncho Billy Anderson", "Frank Hanaway", "A.C. Abadie"],
+  "duration": 12,
+  "price": 0,
+  "isPremium": false,
+  "genres": ["action"],
+  "status": "PUBLISHED",
+  "platforms": ["Web", "Mobile"],
+  "archiveId": "TheGreatTrainRobbery1903",
+  "videoFile": "TheGreatTrainRobbery1903.mp4",
+  "posterUrl": "https://archive.org/services/img/TheGreatTrainRobbery1903",
+  "backdropUrl": "https://archive.org/services/img/TheGreatTrainRobbery1903",
+  "videoUrl": "https://archive.org/download/TheGreatTrainRobbery1903/TheGreatTrainRobbery1903.mp4"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "The Adventurer",
+  "slug": "the-adventurer",
+  "description": "A convict escapes from prison, rescues a wealthy woman from drowning, and is invited into high society — while dodging the police and a jealous rival. One of Chaplin's most acrobatic comedies.",
+  "year": 1917,
+  "director": "Charlie Chaplin",
+  "cast": ["Charlie Chaplin", "Edna Purviance", "Eric Campbell"],
+  "duration": 23,
+  "price": 0,
+  "isPremium": false,
+  "genres": ["comedy"],
+  "status": "PUBLISHED",
+  "platforms": ["Web", "Mobile"],
+  "archiveId": "TheAdventurer1917",
+  "videoFile": "The-Adventurer-v2.mp4",
+  "posterUrl": "https://archive.org/services/img/TheAdventurer1917",
+  "backdropUrl": "https://archive.org/services/img/TheAdventurer1917",
+  "videoUrl": "https://archive.org/download/TheAdventurer1917/The-Adventurer-v2.mp4"
+}

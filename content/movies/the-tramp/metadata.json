@@ -1,0 +1,19 @@
+{
+  "title": "The Tramp",
+  "slug": "the-tramp",
+  "description": "The Little Tramp rescues a farmer's daughter from thieves and finds temporary work on the farm, falling in love with her along the way — only to discover she already has a sweetheart.",
+  "year": 1915,
+  "director": "Charlie Chaplin",
+  "cast": ["Charlie Chaplin", "Edna Purviance", "Lloyd Bacon"],
+  "duration": 26,
+  "price": 0,
+  "isPremium": false,
+  "genres": ["comedy", "drama"],
+  "status": "PUBLISHED",
+  "platforms": ["Web", "Mobile"],
+  "archiveId": "TheTramp1915",
+  "videoFile": "The-Tramp (1915).mp4",
+  "posterUrl": "https://archive.org/services/img/TheTramp1915",
+  "backdropUrl": "https://archive.org/services/img/TheTramp1915",
+  "videoUrl": "https://archive.org/download/TheTramp1915/The-Tramp%20(1915).mp4"
+}

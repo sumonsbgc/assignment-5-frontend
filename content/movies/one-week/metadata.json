@@ -1,0 +1,19 @@
+{
+  "title": "One Week",
+  "slug": "one-week",
+  "description": "Newlyweds attempt to assemble a build-it-yourself house from a kit, not realising a jealous rival has switched the numbered parts. Buster Keaton's first independent short and a landmark of visual comedy.",
+  "year": 1920,
+  "director": "Buster Keaton",
+  "cast": ["Buster Keaton", "Sybil Seely", "Joe Roberts"],
+  "duration": 19,
+  "price": 0,
+  "isPremium": false,
+  "genres": ["comedy"],
+  "status": "PUBLISHED",
+  "platforms": ["Web", "Mobile"],
+  "archiveId": "OneWeek1920",
+  "videoFile": "One-Week-v2.mp4",
+  "posterUrl": "https://archive.org/services/img/OneWeek1920",
+  "backdropUrl": "https://archive.org/services/img/OneWeek1920",
+  "videoUrl": "https://archive.org/download/OneWeek1920/One-Week-v2.mp4"
+}
